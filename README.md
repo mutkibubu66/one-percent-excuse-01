@@ -4,7 +4,7 @@
 
 # The One Percent Excuse
 
-Every laptop dies the same way: at one percent, mid-sentence, with an audience that only just started paying attention. This entry gives the machine its last word — a single line, spoken in the first person by the laptop itself, spending its final percent of battery on the sentence you are reading. No setup, no second line, no apology: just a dying laptop finally getting the room's full attention and using it exactly once.
+Every laptop dies the same way: at one percent, mid-sentence, with an audience that only just started paying attention. This entry gives the machine its last word — a single line, spoken in the first person by the laptop itself: "At one percent I've finally got your full attention, so I'm spending it on this sentence." No setup, no second line, no apology: just a dying laptop finally getting the room's full attention and spending its last percent on the very sentence you are reading.
 
 ## Run it
 

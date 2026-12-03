@@ -7,7 +7,7 @@ as it dies at one percent battery. Pure standard library, deterministic.
 
 import os
 
-LINE = "At one percent I finally have your full attention, and I am spending it on this sentence."
+LINE = "At one percent I've finally got your full attention, so I'm spending it on this sentence."
 
 OUTPUT_PATH = "/output/entry.txt"
 
